@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const mathScores = parseInt(prompt("Enter math scores"))
+        const englishScores = parseInt(prompt("Enter english scores"))
+        const csScores = parseInt(prompt("Enter cs scores")) //cs - computer science
+        if ((mathScores > 100 || mathScores < 0) || (englishScores > 100 || englishScores < 0) || (csScores > 100 || csScores < 0)) {
+            console.log("Invalid scores")
+        }
+        else if (mathScores >= 70 && englishScores >= 70 && csScores >= 70) {
+            console.log("Passed")
+        } else if (mathScores >= 90 && englishScores >= 90 && csScores >= 90) {
+            console.log("Passed with scholarship")
+        } else if (mathScores > 50 || englishScores > 50 || csScores > 50) {
+            console.log("Fail")
+        } else {
+            console.log("Take exam again.")
+        }
+    </script>
+</body>
+</html>

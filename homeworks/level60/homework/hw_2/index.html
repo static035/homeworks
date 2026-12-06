@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const ans = parseInt(window.prompt("Enter any number:"));
+        if (ans > 0) {
+            console.log("answer is positive number")
+        } else if (ans < 0) {
+            console.log("answer is negative number")
+        } else {
+            console.log("Your number is zero.")
+        }
+        console.log(ans % 2 === 0 ? "Even" : "Odd") //აქ ternary operator უფრო ამოკლებს კოდს, ვიდრე if else..
+    </script>
+</body>
+</html>

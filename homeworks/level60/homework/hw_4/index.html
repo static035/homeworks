@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const userAge = parseInt(window.prompt("Enter your age:"))
+        const confirmed = window.confirm("Do you have student card?");
+
+        if (userAge < 0) {
+            document.body.innerHTML = "Invalid user age."
+        } else if (userAge <= 12) {
+            console.log("5 gel")
+        } else if (userAge <= 17) {
+            console.log("8 gel")
+        } else if (userAge <= 100) {
+            console.log("12 gel")
+        } else if ((userAge <= 25 && userAge >= 18) && confirmed) {
+            console.log("20% diskount")
+        }
+    </script>
+</body>
+</html>
