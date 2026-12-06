@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const arrNumbers = [5, -5, 8, 10, 9, 6, 1, 0, -10]
+        const inputInt = parseInt(prompt("Enter Number"))
+        
+        if (inputInt < arrNumbers.length && inputInt >= 0) {
+            console.log(`Index found: ${arrNumbers[inputInt]}`)
+        } else {
+            throw new Error("Index out of range")
+        }
+        console.log()
+    </script>
+</body>
+</html>

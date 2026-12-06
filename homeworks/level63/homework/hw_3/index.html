@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const ints = [5, -5, 8, 10, 9, 6, 1, 0, -10]
+        const inputInt = parseInt(prompt("Enter Number"))
+        let moreC = 0
+        let lessC = 0
+        let equalC = 0
+        for (let int of ints) {
+            if (inputInt > int) {
+                moreC++
+            } else if (inputInt < int) {
+                lessC++
+            } else {
+                equalC++
+            }
+        }
+        console.log(moreC, lessC, equalC)
+    </script>
+</body>
+</html>

@@ -119,3 +119,64 @@
 # print(two_oldest_ages([1, 5, 87, 45, 8, 8]))
 # print(two_oldest_ages([6, 5, 83, 5, 3, 18]))
 # print(two_oldest_ages([10, 1]))
+
+# import math
+# def factorial(n):
+#     if n < 0 or n > 12:
+#         raise ValueError
+#     return math.factorial(n)
+# # TEST CASES
+# print(factorial(0))
+# print(factorial(1))
+# print(factorial(2))
+# print(factorial(3))
+
+# def small_enough(array, limit):
+#     for i in array:
+#         if i > limit:
+#             return False
+#         else:
+#             continue
+            
+#     return True
+
+# def capitals(word):
+#     capitals_list = []
+#     for i in range(len(word)):
+#         if word[i].isupper():
+#             capitals_list.append(i)
+#     return capitals_list
+
+
+# def sum_digits(n : int) -> int:
+#     return sum(map(int, str(abs(n))))
+
+# def two_oldest_ages(ages):
+#     sortedAges = sorted(ages)
+#     return [sortedAges[len(ages)-2], sortedAges[len(ages)-1]]
+
+# def check_exam(arr1,arr2):
+#     exam_points = 0
+#     for i in range(len(arr1)):
+#         if arr1[i] == arr2[i]:
+#             exam_points += 4
+#         elif not arr2[i]:
+#             continue
+#         else:
+#             exam_points -= 1
+            
+#     if exam_points <= 0:
+#         return 0
+#     else: return exam_points
+
+# def in_asc_order(arr):
+#     sortedArr = sorted(arr)
+#     return arr == sortedArr
+
+# import math
+# def factorial(n):
+#     return math.factorial(n)
+
+# def angle(n):
+#     return (n-2)*180
+

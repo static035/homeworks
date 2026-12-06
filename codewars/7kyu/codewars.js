@@ -62,3 +62,19 @@
 // console.log(number([[3,0],[9,1],[4,10],[12,2],[6,1],[7,10]]))
 // console.log(number([[3,0],[9,1],[4,8],[12,2],[6,1],[7,8]]))
 
+// function factorial(n) {
+//     let result = 1
+//     if (n > 12 || n < 0) {
+//         throw new RangeError
+//     }
+//     for (let num = 2; num <= n; num++) {
+//         result *= num
+//     }
+//     return result
+// }
+
+// // TEST CASES
+// console.log(factorial(0))
+// console.log(factorial(1))
+// console.log(factorial(2))
+// console.log(factorial(3))

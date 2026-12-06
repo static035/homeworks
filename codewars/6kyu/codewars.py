@@ -31,3 +31,15 @@
             
     # return best
 
+# def high(x):
+#     best = ""
+#     best_score = 0
+#     splitted = x.split()
+#     for word in splitted:
+#         score = sum(ord(c) - 96 for c in word)
+#         if score > best_score:
+#             best = word
+#             best_score = score
+            
+#     return best
+
